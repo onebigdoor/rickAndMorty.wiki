@@ -57,3 +57,5 @@ Great developers are naturally curious.  They learn new things on their own all 
 
 Great developers are constantly "sharpening their saw."  They are looking for ways to improve all aspects of their work.  Not just the coding itself, but all of the above characteristics as well.  
 
+- 2021 Christopher Garrett
+
